@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "description": "backend de mi aplicacion pediatrica",
   "license": "ISC",
-  "author": "Francisco Rodriguez",
+  "author": "Sheily Gomez",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
+    "start":"node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
